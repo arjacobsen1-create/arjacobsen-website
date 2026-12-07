@@ -1,14 +1,14 @@
 # arjacobsen.com — Website Runbook
 
-Owner: Anahita Jacobsen. This file is the plain-language record of how her portfolio website is set up, so she, Stephan, or any other tool can pick it up cold and run it. Nothing here is a proposal. It describes what is live now.
+Owner: Anahita Jacobsen. This file is the plain-language record of how her portfolio website is set up, so she or any other tool can pick it up cold and run it. Nothing here is a proposal. It describes what is live now.
 
 ## Live status
 
 - Live since: December 7, 2026.
-- Address: https://arjacobsen.com (also http://arjacobsen.com while the secure certificate finishes provisioning on GitHub's side).
+- Address: https://arjacobsen.com (also http://arjacobsen.com while the secure certificate is being provisioned on GitHub's side).
 - GitHub repo: https://github.com/arjacobsen1-create/arjacobsen-website (public, main branch).
 - Hosting: GitHub Pages, serving from the main branch root of that repo, with the custom domain arjacobsen.com attached in the repo settings.
-- Domain: arjacobsen.com, registered December 6, 2026 at Porkbun for 10 years, expires December 6, 2036. WHOIS privacy is on. Auto-renewal was left undecided at her instruction.
+- Domain: arjacobsen.com, registered at Porkbun, with WHOIS privacy on.
 - DNS: set at Porkbun on December 7, 2026, per GitHub's published Pages settings checked that day: four A records and four AAAA records for the apex domain, plus a www CNAME pointing to arjacobsen1-create.github.io. Before changing any DNS record, re-check the current values against GitHub's official Pages documentation. Do not rely on values remembered from this file.
 - Footer: the "Private prototype for review" line was removed at publish time. It must not come back.
 
@@ -80,4 +80,4 @@ The custom domain `arjacobsen.com` must be attached only to the `arjacobsen-webs
 - Wait two minutes and reload. Pages redeploys take a short while.
 - Hard-reload the page in the browser, in case it is showing a cached copy.
 - Check the repo's Actions or Pages settings to confirm the latest commit deployed.
-- If the secure (padlock) version is still missing, that is GitHub's certificate provisioning, not the page. It follows on its own.
+- If the secure (padlock) version is still missing after a day, provisioning is automatic but not guaranteed: check that the DNS records still match GitHub's current published Pages values and that the custom domain is still set in the repo's Pages settings.

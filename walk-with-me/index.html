@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Walk With Me — Anahita Jacobsen</title>
+<meta name="description" content="Come on a walk with me — twelve steps, four countries, one working life. A short playable journey through Dubai, Sydney, Auckland and Montreal." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a192f; --bg-deep:#071224;
+    --ink:#eef1ff; --muted:#a8b2d1;
+    --mint:#64ffda;
+    --font:"Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.65;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+  header{padding:14px 20px 10px;background:var(--bg-deep);border-bottom:1px solid rgba(100,255,218,.14)}
+  .back{display:inline-block;color:var(--mint);text-decoration:none;font-weight:700;font-size:.92rem}
+  .back:hover{text-decoration:underline}
+  h1{margin:6px 0 2px;font-size:1.55rem;font-weight:900;letter-spacing:.01em}
+  .lede{margin:0;color:var(--muted);font-size:1rem;font-weight:600}
+  main{flex:1;display:flex;min-height:0}
+  iframe{flex:1;width:100%;height:100%;border:0;display:block;background:var(--bg)}
+</style>
+</head>
+<body>
+  <header>
+    <a class="back" href="/">&larr; Anahita Jacobsen</a>
+    <h1>Walk With Me</h1>
+    <p class="lede">Come on a walk with me &mdash; twelve steps, four countries, one working life.</p>
+  </header>
+  <main>
+    <iframe src="game.html" title="Start Your Journey — a playable walk through Dubai, Sydney, Auckland and Montreal" allow="autoplay"></iframe>
+  </main>
+</body>
+</html>

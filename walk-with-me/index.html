@@ -17,20 +17,23 @@
   }
   *{box-sizing:border-box}
   html,body{height:100%}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.65;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
-  header{padding:14px 20px 10px;background:var(--bg-deep);border-bottom:1px solid rgba(100,255,218,.14)}
-  .back{display:inline-block;color:var(--mint);text-decoration:none;font-weight:700;font-size:.92rem}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.5;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+  header{padding:8px 16px;background:var(--bg-deep);border-bottom:1px solid rgba(100,255,218,.14)}
+  .toprow{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .back{color:var(--mint);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}
   .back:hover{text-decoration:underline}
-  h1{margin:6px 0 2px;font-size:1.55rem;font-weight:900;letter-spacing:.01em}
-  .lede{margin:0;color:var(--muted);font-size:1rem;font-weight:600}
+  h1{margin:0;font-size:1.25rem;font-weight:900;letter-spacing:.01em}
+  .lede{margin:1px 0 0;color:var(--muted);font-size:.88rem;font-weight:600}
   main{flex:1;display:flex;min-height:0}
   iframe{flex:1;width:100%;height:100%;border:0;display:block;background:var(--bg)}
 </style>
 </head>
 <body>
   <header>
-    <a class="back" href="/">&larr; Anahita Jacobsen</a>
-    <h1>Walk With Me</h1>
+    <div class="toprow">
+      <a class="back" href="/">&larr; Anahita Jacobsen</a>
+      <h1>Walk With Me</h1>
+    </div>
     <p class="lede">Come on a walk with me &mdash; twelve steps, four countries, one working life.</p>
   </header>
   <main>
